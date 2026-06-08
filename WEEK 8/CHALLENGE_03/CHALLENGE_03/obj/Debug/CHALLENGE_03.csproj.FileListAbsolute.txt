@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\bin\Debug\CHALLENGE_03.exe.config
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\bin\Debug\CHALLENGE_03.exe
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\bin\Debug\CHALLENGE_03.pdb
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\obj\Debug\CHALLENGE_03.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\obj\Debug\CHALLENGE_03.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\obj\Debug\CHALLENGE_03.exe
+C:\Users\LTC\source\repos\CHALLENGE_03\CHALLENGE_03\obj\Debug\CHALLENGE_03.pdb

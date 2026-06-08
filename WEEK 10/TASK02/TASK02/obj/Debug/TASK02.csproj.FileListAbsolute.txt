@@ -1,0 +1,20 @@
+C:\Users\LTC\source\repos\TASK02\TASK02\bin\Debug\TASK02.exe.config
+C:\Users\LTC\source\repos\TASK02\TASK02\bin\Debug\TASK02.exe
+C:\Users\LTC\source\repos\TASK02\TASK02\bin\Debug\TASK02.pdb
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.Form1.resources
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.Properties.Resources.resources
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.csproj.GenerateResource.cache
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.exe
+C:\Users\LTC\source\repos\TASK02\TASK02\obj\Debug\TASK02.pdb
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.csproj.AssemblyReference.cache
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.Form1.resources
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.Properties.Resources.resources
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.csproj.GenerateResource.cache
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.csproj.CoreCompileInputs.cache
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.exe
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\obj\Debug\TASK02.pdb
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\bin\Debug\TASK02.exe.config
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\bin\Debug\TASK02.exe
+D:\sem2\OOP LAB\WEEK 10\TASK02\TASK02\bin\Debug\TASK02.pdb

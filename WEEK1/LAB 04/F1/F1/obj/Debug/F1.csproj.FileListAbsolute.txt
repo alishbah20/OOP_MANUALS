@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\F1\F1\obj\Debug\F1.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\F1\F1\obj\Debug\F1.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\F1\F1\bin\Debug\F1.exe.config
+C:\Users\LTC\source\repos\F1\F1\bin\Debug\F1.exe
+C:\Users\LTC\source\repos\F1\F1\bin\Debug\F1.pdb
+C:\Users\LTC\source\repos\F1\F1\obj\Debug\F1.exe
+C:\Users\LTC\source\repos\F1\F1\obj\Debug\F1.pdb

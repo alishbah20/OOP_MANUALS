@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|c:\\users\\ltc\\source\\repos\\solveddtask2\\solveddtask2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|solutionrelative:solveddtask2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|c:\\users\\ltc\\source\\repos\\solveddtask2\\solveddtask2\\credentials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|solutionrelative:solveddtask2\\credentials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|c:\\users\\ltc\\source\\repos\\solveddtask2\\solveddtask2\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|solutionrelative:solveddtask2\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|c:\\users\\ltc\\source\\repos\\solveddtask2\\solveddtask2\\productbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70A0BC25-3862-4D38-AF25-76E6F7CF5CC0}|solveddtask2\\solveddtask2.csproj|solutionrelative:solveddtask2\\productbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "credentials.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\credentials.cs",
+              "RelativeDocumentMoniker": "solveddtask2\\credentials.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\credentials.cs",
+              "RelativeToolTip": "solveddtask2\\credentials.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwDoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:24:42.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "customer.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\customer.cs",
+              "RelativeDocumentMoniker": "solveddtask2\\customer.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\customer.cs",
+              "RelativeToolTip": "solveddtask2\\customer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwGsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:23:54.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\Program.cs",
+              "RelativeDocumentMoniker": "solveddtask2\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\Program.cs",
+              "RelativeToolTip": "solveddtask2\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwFgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T14:44:39.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "productBL.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\productBL.cs",
+              "RelativeDocumentMoniker": "solveddtask2\\productBL.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\solveddtask2\\solveddtask2\\productBL.cs",
+              "RelativeToolTip": "solveddtask2\\productBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T14:43:44.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

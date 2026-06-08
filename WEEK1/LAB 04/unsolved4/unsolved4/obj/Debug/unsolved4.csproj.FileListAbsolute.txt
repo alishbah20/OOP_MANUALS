@@ -1,0 +1,14 @@
+C:\Users\LTC\source\repos\unsolved4\unsolved4\bin\Debug\unsolved4.exe.config
+C:\Users\LTC\source\repos\unsolved4\unsolved4\bin\Debug\unsolved4.exe
+C:\Users\LTC\source\repos\unsolved4\unsolved4\bin\Debug\unsolved4.pdb
+C:\Users\LTC\source\repos\unsolved4\unsolved4\obj\Debug\unsolved4.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\unsolved4\unsolved4\obj\Debug\unsolved4.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\unsolved4\unsolved4\obj\Debug\unsolved4.exe
+C:\Users\LTC\source\repos\unsolved4\unsolved4\obj\Debug\unsolved4.pdb
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\bin\Debug\unsolved4.exe.config
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\bin\Debug\unsolved4.exe
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\bin\Debug\unsolved4.pdb
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\obj\Debug\unsolved4.csproj.AssemblyReference.cache
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\obj\Debug\unsolved4.csproj.CoreCompileInputs.cache
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\obj\Debug\unsolved4.exe
+D:\sem2\OOP LAB\WEEK1\LAB 04\unsolved4\unsolved4\obj\Debug\unsolved4.pdb

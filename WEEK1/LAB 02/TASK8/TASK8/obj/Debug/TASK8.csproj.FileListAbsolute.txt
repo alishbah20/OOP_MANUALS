@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\TASK8\TASK8\bin\Debug\TASK8.exe.config
+C:\Users\LTC\source\repos\TASK8\TASK8\bin\Debug\TASK8.exe
+C:\Users\LTC\source\repos\TASK8\TASK8\bin\Debug\TASK8.pdb
+C:\Users\LTC\source\repos\TASK8\TASK8\obj\Debug\TASK8.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\TASK8\TASK8\obj\Debug\TASK8.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\TASK8\TASK8\obj\Debug\TASK8.exe
+C:\Users\LTC\source\repos\TASK8\TASK8\obj\Debug\TASK8.pdb

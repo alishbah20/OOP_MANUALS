@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\circle\circle\bin\Debug\circle.exe.config
+C:\Users\LTC\source\repos\circle\circle\bin\Debug\circle.exe
+C:\Users\LTC\source\repos\circle\circle\bin\Debug\circle.pdb
+C:\Users\LTC\source\repos\circle\circle\obj\Debug\circle.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\circle\circle\obj\Debug\circle.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\circle\circle\obj\Debug\circle.exe
+C:\Users\LTC\source\repos\circle\circle\obj\Debug\circle.pdb

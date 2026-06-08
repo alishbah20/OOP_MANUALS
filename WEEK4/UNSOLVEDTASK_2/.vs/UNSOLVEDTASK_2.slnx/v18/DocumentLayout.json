@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\UNSOLVEDTASK_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E96BFF7-5309-4B0E-8E3C-4470CF05525F}|UNSOLVEDTASK_2\\UNSOLVEDTASK_2.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtask_2\\unsolvedtask_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E96BFF7-5309-4B0E-8E3C-4470CF05525F}|UNSOLVEDTASK_2\\UNSOLVEDTASK_2.csproj|solutionrelative:unsolvedtask_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\UNSOLVEDTASK_2\\UNSOLVEDTASK_2\\Program.cs",
+              "RelativeDocumentMoniker": "UNSOLVEDTASK_2\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\UNSOLVEDTASK_2\\UNSOLVEDTASK_2\\Program.cs",
+              "RelativeToolTip": "UNSOLVEDTASK_2\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T08:25:22.141Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

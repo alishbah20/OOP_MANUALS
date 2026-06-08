@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\area\area\bin\Debug\area.exe.config
+C:\Users\LTC\source\repos\area\area\bin\Debug\area.exe
+C:\Users\LTC\source\repos\area\area\bin\Debug\area.pdb
+C:\Users\LTC\source\repos\area\area\obj\Debug\area.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\area\area\obj\Debug\area.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\area\area\obj\Debug\area.exe
+C:\Users\LTC\source\repos\area\area\obj\Debug\area.pdb

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|solutionrelative:unsolvedtassk2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|solutionrelative:unsolvedtassk2\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAF4FF84-851D-4065-8B0F-7932D9DEE7DF}|unsolvedtassk2\\unsolvedtassk2.csproj|solutionrelative:unsolvedtassk2\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "playlist.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\playlist.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk2\\playlist.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\playlist.cs*",
+              "RelativeToolTip": "unsolvedtassk2\\playlist.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:41:57.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "song.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\song.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk2\\song.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\song.cs*",
+              "RelativeToolTip": "unsolvedtassk2\\song.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:41:47.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\Program.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk2\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk2\\unsolvedtassk2\\Program.cs*",
+              "RelativeToolTip": "unsolvedtassk2\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:40:51.275Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

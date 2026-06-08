@@ -1,0 +1,14 @@
+C:\Users\LTC\source\repos\T6\T6\obj\Debug\T6.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\T6\T6\obj\Debug\T6.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\T6\T6\bin\Debug\T6.exe.config
+C:\Users\LTC\source\repos\T6\T6\bin\Debug\T6.exe
+C:\Users\LTC\source\repos\T6\T6\bin\Debug\T6.pdb
+C:\Users\LTC\source\repos\T6\T6\obj\Debug\T6.exe
+C:\Users\LTC\source\repos\T6\T6\obj\Debug\T6.pdb
+D:\OOP LAB\LAB 03\T6\T6\bin\Debug\T6.exe.config
+D:\OOP LAB\LAB 03\T6\T6\bin\Debug\T6.exe
+D:\OOP LAB\LAB 03\T6\T6\bin\Debug\T6.pdb
+D:\OOP LAB\LAB 03\T6\T6\obj\Debug\T6.csproj.AssemblyReference.cache
+D:\OOP LAB\LAB 03\T6\T6\obj\Debug\T6.csproj.CoreCompileInputs.cache
+D:\OOP LAB\LAB 03\T6\T6\obj\Debug\T6.exe
+D:\OOP LAB\LAB 03\T6\T6\obj\Debug\T6.pdb

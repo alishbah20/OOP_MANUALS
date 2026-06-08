@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|solutionrelative:unsolvedtassk3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|solutionrelative:unsolvedtassk3\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|solutionrelative:unsolvedtassk3\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B942EF31-9987-45D0-8326-AF6A6DCC3AD6}|unsolvedtassk3\\unsolvedtassk3.csproj|solutionrelative:unsolvedtassk3\\set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "workout.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\workout.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk3\\workout.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\workout.cs",
+              "RelativeToolTip": "unsolvedtassk3\\workout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:47:08.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "exercise.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\exercise.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk3\\exercise.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\exercise.cs",
+              "RelativeToolTip": "unsolvedtassk3\\exercise.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:46:58.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "set.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\set.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk3\\set.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\set.cs",
+              "RelativeToolTip": "unsolvedtassk3\\set.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:46:49.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\Program.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk3\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk3\\unsolvedtassk3\\Program.cs",
+              "RelativeToolTip": "unsolvedtassk3\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:46:03.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

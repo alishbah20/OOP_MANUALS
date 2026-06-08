@@ -1,0 +1,10 @@
+C:\Users\LTC\source\repos\TASK01\TASK01\bin\Debug\TASK01.exe.config
+C:\Users\LTC\source\repos\TASK01\TASK01\bin\Debug\TASK01.exe
+C:\Users\LTC\source\repos\TASK01\TASK01\bin\Debug\TASK01.pdb
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.Form1.resources
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.Properties.Resources.resources
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.csproj.GenerateResource.cache
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.exe
+C:\Users\LTC\source\repos\TASK01\TASK01\obj\Debug\TASK01.pdb

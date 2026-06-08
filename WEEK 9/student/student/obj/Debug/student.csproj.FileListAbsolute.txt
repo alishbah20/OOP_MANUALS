@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\student\student\bin\Debug\student.exe.config
+C:\Users\LTC\source\repos\student\student\bin\Debug\student.exe
+C:\Users\LTC\source\repos\student\student\bin\Debug\student.pdb
+C:\Users\LTC\source\repos\student\student\obj\Debug\student.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\student\student\obj\Debug\student.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\student\student\obj\Debug\student.exe
+C:\Users\LTC\source\repos\student\student\obj\Debug\student.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOP LAB\\LAB 03\\T6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F32563D0-FB44-4358-9547-D92C5CFDD350}|T6\\T6.csproj|d:\\oop lab\\lab 03\\t6\\t6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F32563D0-FB44-4358-9547-D92C5CFDD350}|T6\\T6.csproj|solutionrelative:t6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OOP LAB\\LAB 03\\T6\\T6\\Program.cs",
+              "RelativeDocumentMoniker": "T6\\Program.cs",
+              "ToolTip": "D:\\OOP LAB\\LAB 03\\T6\\T6\\Program.cs",
+              "RelativeToolTip": "T6\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T20:58:25.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

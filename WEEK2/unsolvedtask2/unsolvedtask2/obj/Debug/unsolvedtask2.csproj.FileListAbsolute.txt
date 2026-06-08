@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\bin\Debug\unsolvedtask2.exe.config
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\bin\Debug\unsolvedtask2.exe
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\bin\Debug\unsolvedtask2.pdb
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\obj\Debug\unsolvedtask2.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\obj\Debug\unsolvedtask2.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\obj\Debug\unsolvedtask2.exe
+C:\Users\LTC\source\repos\unsolvedtask2\unsolvedtask2\obj\Debug\unsolvedtask2.pdb

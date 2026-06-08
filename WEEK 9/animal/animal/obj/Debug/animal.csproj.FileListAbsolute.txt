@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\animal\animal\bin\Debug\animal.exe.config
+C:\Users\LTC\source\repos\animal\animal\bin\Debug\animal.exe
+C:\Users\LTC\source\repos\animal\animal\bin\Debug\animal.pdb
+C:\Users\LTC\source\repos\animal\animal\obj\Debug\animal.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\animal\animal\obj\Debug\animal.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\animal\animal\obj\Debug\animal.exe
+C:\Users\LTC\source\repos\animal\animal\obj\Debug\animal.pdb

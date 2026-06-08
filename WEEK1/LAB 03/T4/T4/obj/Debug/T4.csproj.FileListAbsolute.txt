@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\T4\T4\obj\Debug\T4.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\T4\T4\obj\Debug\T4.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\T4\T4\bin\Debug\T4.exe.config
+C:\Users\LTC\source\repos\T4\T4\bin\Debug\T4.exe
+C:\Users\LTC\source\repos\T4\T4\bin\Debug\T4.pdb
+C:\Users\LTC\source\repos\T4\T4\obj\Debug\T4.exe
+C:\Users\LTC\source\repos\T4\T4\obj\Debug\T4.pdb

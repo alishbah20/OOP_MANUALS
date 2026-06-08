@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|c:\\users\\ltc\\source\\repos\\unsolveddtask1\\unsolveddtask1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|solutionrelative:unsolveddtask1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|c:\\users\\ltc\\source\\repos\\unsolveddtask1\\unsolveddtask1\\blmypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|solutionrelative:unsolveddtask1\\blmypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|c:\\users\\ltc\\source\\repos\\unsolveddtask1\\unsolveddtask1\\blmyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62FCC71-ACAA-46BE-8D5E-7333B7C37212}|unsolveddtask1\\unsolveddtask1.csproj|solutionrelative:unsolveddtask1\\blmyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BLmyline.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\BLmyline.cs",
+              "RelativeDocumentMoniker": "unsolveddtask1\\BLmyline.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\BLmyline.cs",
+              "RelativeToolTip": "unsolveddtask1\\BLmyline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:50:27.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BLmypoint.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\BLmypoint.cs",
+              "RelativeDocumentMoniker": "unsolveddtask1\\BLmypoint.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\BLmypoint.cs",
+              "RelativeToolTip": "unsolveddtask1\\BLmypoint.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:50:08.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\Program.cs",
+              "RelativeDocumentMoniker": "unsolveddtask1\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolveddtask1\\unsolveddtask1\\Program.cs",
+              "RelativeToolTip": "unsolveddtask1\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwDQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T12:47:02.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

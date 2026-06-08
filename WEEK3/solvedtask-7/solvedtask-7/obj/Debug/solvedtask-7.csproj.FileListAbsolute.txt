@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\obj\Debug\solvedtask-7.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\obj\Debug\solvedtask-7.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\bin\Debug\solvedtask-7.exe.config
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\bin\Debug\solvedtask-7.exe
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\bin\Debug\solvedtask-7.pdb
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\obj\Debug\solvedtask-7.exe
+C:\Users\LTC\source\repos\solvedtask-7\solvedtask-7\obj\Debug\solvedtask-7.pdb

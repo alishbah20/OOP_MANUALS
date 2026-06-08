@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\TASK5\TASK5\obj\Debug\TASK5.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\TASK5\TASK5\obj\Debug\TASK5.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\TASK5\TASK5\bin\Debug\TASK5.exe.config
+C:\Users\LTC\source\repos\TASK5\TASK5\bin\Debug\TASK5.exe
+C:\Users\LTC\source\repos\TASK5\TASK5\bin\Debug\TASK5.pdb
+C:\Users\LTC\source\repos\TASK5\TASK5\obj\Debug\TASK5.exe
+C:\Users\LTC\source\repos\TASK5\TASK5\obj\Debug\TASK5.pdb

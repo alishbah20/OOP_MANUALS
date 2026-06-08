@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\TASK10\TASK10\bin\Debug\TASK10.exe.config
+C:\Users\LTC\source\repos\TASK10\TASK10\bin\Debug\TASK10.exe
+C:\Users\LTC\source\repos\TASK10\TASK10\bin\Debug\TASK10.pdb
+C:\Users\LTC\source\repos\TASK10\TASK10\obj\Debug\TASK10.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\TASK10\TASK10\obj\Debug\TASK10.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\TASK10\TASK10\obj\Debug\TASK10.exe
+C:\Users\LTC\source\repos\TASK10\TASK10\obj\Debug\TASK10.pdb

@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\bin\Debug\unslvedtask-5.exe.config
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\bin\Debug\unslvedtask-5.exe
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\bin\Debug\unslvedtask-5.pdb
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\obj\Debug\unslvedtask-5.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\obj\Debug\unslvedtask-5.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\obj\Debug\unslvedtask-5.exe
+C:\Users\LTC\source\repos\unslvedtask-5\unslvedtask-5\obj\Debug\unslvedtask-5.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\solvedtask-5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1636E0F2-C8EA-4289-9C40-2470856F7B5D}|solvedtask-5\\solvedtask-5.csproj|c:\\users\\ltc\\source\\repos\\solvedtask-5\\solvedtask-5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1636E0F2-C8EA-4289-9C40-2470856F7B5D}|solvedtask-5\\solvedtask-5.csproj|solutionrelative:solvedtask-5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\solvedtask-5\\solvedtask-5\\Program.cs",
+              "RelativeDocumentMoniker": "solvedtask-5\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\solvedtask-5\\solvedtask-5\\Program.cs",
+              "RelativeToolTip": "solvedtask-5\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:16:35.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

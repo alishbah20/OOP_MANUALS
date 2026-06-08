@@ -1,0 +1,2 @@
+C:\Users\LTC\source\repos\solvedtassk4\solvedtassk4\obj\Debug\solvedtassk4.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\solvedtassk4\solvedtassk4\obj\Debug\solvedtassk4.csproj.CoreCompileInputs.cache

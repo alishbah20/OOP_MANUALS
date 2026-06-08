@@ -1,0 +1,7 @@
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\bin\Debug\SOLVEDTASK_9.exe.config
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\bin\Debug\SOLVEDTASK_9.exe
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\bin\Debug\SOLVEDTASK_9.pdb
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\obj\Debug\SOLVEDTASK_9.csproj.AssemblyReference.cache
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\obj\Debug\SOLVEDTASK_9.csproj.CoreCompileInputs.cache
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\obj\Debug\SOLVEDTASK_9.exe
+C:\Users\LTC\source\repos\SOLVEDTASK_9\SOLVEDTASK_9\obj\Debug\SOLVEDTASK_9.pdb

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\socialmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\socialmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|c:\\users\\ltc\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D885C18C-708B-41E8-8E83-2C4772547A0B}|unsolvedtassk4\\unsolvedtassk4.csproj|solutionrelative:unsolvedtassk4\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "socialmedia.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\socialmedia.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\socialmedia.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\socialmedia.cs",
+              "RelativeToolTip": "unsolvedtassk4\\socialmedia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T00:03:56.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "comment.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\comment.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\comment.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\comment.cs",
+              "RelativeToolTip": "unsolvedtassk4\\comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T00:00:19.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "user.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\user.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\user.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\user.cs",
+              "RelativeToolTip": "unsolvedtassk4\\user.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:58:31.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "post.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\post.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\post.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\post.cs",
+              "RelativeToolTip": "unsolvedtassk4\\post.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwCkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:58:25.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "like.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\like.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\like.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\like.cs",
+              "RelativeToolTip": "unsolvedtassk4\\like.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:58:04.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\Program.cs",
+              "RelativeDocumentMoniker": "unsolvedtassk4\\Program.cs",
+              "ToolTip": "C:\\Users\\LTC\\source\\repos\\unsolvedtassk4\\unsolvedtassk4\\Program.cs",
+              "RelativeToolTip": "unsolvedtassk4\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T23:57:19.119Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
